@@ -47,7 +47,8 @@ Hosting: GitHub Pages from `main`, repository root. Every push to `main` goes li
 - Conference abstract submission form (Google Forms, created by Mark from the Apps Script): https://docs.google.com/forms/d/e/1FAIpQLScvDh23iHqLBVSiPW9tf7ZdetvPODvM_-vrMVtpVvPA2N1f8w/viewform — all "Submit your abstract" buttons and the Guidelines point link to it; conference@srcw.ac.in stays as the contact for questions.
 - Conference key dates (hero chips): 8 Dec 2026 abstract submission, 22 Dec 2026 notification of acceptance, 10 Jan 2027 final paper submission (renamed from "Registration deadline", Mark, 29 Nov 2026), 3 Feb 2027 conference day.
 - Conference submission length (Mark): abstract 150–250 words; full paper up to 2,000 words. Shown next to every "Submit your abstract" (hero, Call for Abstracts bar, Why submit, Guidelines, bottom band).
-- Portraits of Prof. Albert Pinhasov, Prof. Izhak Michaelevski and Dr. Nadia Iermakov (`pinhasov.jpg`, `michaelevski.jpg`, `iermakov.jpg`, 360 × 360) are cropped from photos Mark supplied on Google Drive (29 Nov 2026).
+- Portraits of Prof. Albert Pinhasov and Prof. Izhak Michaelevski (`pinhasov.jpg`, `michaelevski.jpg`, 360 × 360) are cropped from photos Mark supplied on Google Drive (29 Nov 2026). Dr. Nadia Iermakov: `iermakov.jpg` is the Drive portrait (advisory board, brochures); the plenary session card uses her earlier, wider photo `iermakov-plenary.jpg` (Mark's choice).
+- SRCW advisory board photos (`srcw-chitra.jpg`, `srcw-tajunisha.jpg`, `srcw-thamaraiselvi.jpg`, `srcw-gokilamani.jpg`, 360 × 360) come from the official srcw.ac.in staff pages (leadership, staff profiles, Microbiology department dean block).
 - Conference content comes from the SRCW brochure (dates, plenary sessions with Prof. Izhak Michaelevski, Prof. Amit Dvir, Dr. Nadia Iermakov, fees, advisory board).
 
 ## Open items
