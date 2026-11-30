@@ -509,6 +509,10 @@ footer b{color:var(--on-navy)}
 .cf-fees th{text-align:left;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A5868;padding:8px 0;border-bottom:2px solid #0C1A2D}
 .cf-fees td{padding:11px 0;border-bottom:1px solid #C9D3DB;color:#26323F}
 .cf-fees td span{color:#5B6877;font-size:14px}
+.cf-guide-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;margin-top:30px}
+.cf-guide-g .cf-fees{max-width:none}
+.cf-guide-g .cf-pay{grid-template-columns:1fr;gap:26px}
+@media (max-width:900px){.cf-guide-g{grid-template-columns:1fr;gap:36px}}
 .cf-pay{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:start;max-width:860px;margin-top:26px;padding-top:24px;border-top:2px solid #0C1A2D}
 .cf-pay-k{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#2F6DB0}
 .cf-pay-t{margin-top:6px;font-size:19px;font-weight:800;font-stretch:110%;line-height:1.3;color:#0C1A2D}
@@ -531,6 +535,7 @@ footer b{color:var(--on-navy)}
 .cf-people.ph li div{display:flex;flex-direction:column;gap:2px}
 .cf-hosts{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:28px}
 .cf-hosts img{width:auto;max-width:260px}
+.cf-hosts img.cf-host-ph{display:block;width:100%;max-width:none;aspect-ratio:4/3;object-fit:cover;margin:0 0 22px;mix-blend-mode:normal}
 .cf-hosts .cf-role{margin:0 0 16px;font-size:13px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#2F6DB0}
 .cf-hosts h3{margin-top:18px;font-size:19px;font-weight:800;font-stretch:110%;color:#0C1A2D}
 .cf-hosts p{margin-top:8px;font-size:15.5px;line-height:1.6;color:#3C4957}
@@ -1376,9 +1381,9 @@ footer b{color:var(--on-navy)}
   </section>
 
   <section id="cf-guide" class="hk-sec tint">
-    <div class="wrap hk-2col">
+    <div class="wrap">
       <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Participation</p><h2 class="hk-h">Guidelines and fees</h2></div>
-      <div>
+      <div class="cf-guide-g">
         <ul class="hk-ticks2">
           <li><b>Abstract:</b> 150–250 words</li>
           <li><b>Submission:</b> submit your abstract through the <a href="https://docs.google.com/forms/d/e/1FAIpQLSfvyIpUVjjGmRO_lDmPlcFPK5HHxUQCdMV27JY9mFApzuXyNQ/viewform" target="_blank" rel="noopener">online abstract form</a> or by email to <a href="mailto:conference@srcw.ac.in">conference@srcw.ac.in</a>. Ariel University authors, please also send a copy to <a href="mailto:andreydo@ariel.ac.il">andreydo@ariel.ac.il</a></li>
@@ -1390,7 +1395,8 @@ footer b{color:var(--on-navy)}
           <li><b>Included:</b> lunch, refreshments, conference kit and certificates for all registered authors and participants</li>
           <li>No travel or daily allowance is provided</li>
         </ul>
-        <p class="cf-sub" style="margin-top:36px">Registration fees</p>
+        <div>
+        <p class="cf-sub">Registration fees</p>
         <table class="cf-fees">
           <tr><th>Category</th><th>Fee</th></tr>
           <tr><td>Students</td><td>INR 300</td></tr>
@@ -1413,6 +1419,7 @@ footer b{color:var(--on-navy)}
               <p class="cf-note">UPI payment to Sri Ramakrishna College of Arts and Science for Women (from the SRCW brochure). On a phone: <a href="upi://pay?pa=MSSRIRAMAKRISHNACOLLEGEOFARTSANDSCIENCEFORWOMEN.eazypay@icici&amp;pn=M/S.SRI%20RAMAKRISHNA%20COLLEGE%20OF%20ARTS%20AND%20SCIENCE%20FOR%20WOMEN&amp;tr=EZYS7548817333&amp;cu=INR&amp;mc=">pay with a UPI app</a></p>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </div>
@@ -1450,12 +1457,14 @@ footer b{color:var(--on-navy)}
       <div class="cf-hosts">
         <div>
           <p class="cf-role">Organised by</p>
+          <img class="cf-host-ph" src="assets/srcw-building.jpg" alt="Sri Ramakrishna College of Arts and Science for Women, Coimbatore" loading="lazy">
           <img src="assets/srcw.svg" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:58px">
           <h3>Sri Ramakrishna College of Arts and Science for Women</h3>
           <p>Sri Ramakrishna College of Arts and Science for Women is one of the most preferred autonomous women's institutions for higher learning in Coimbatore, with over 35 years of academic heritage. Funded by the Department of Science and Technology under the FIST programme, it offers 12 undergraduate, 4 postgraduate and 6 PhD programmes. The college received the ASSOCHAM Award for Excellence in Promoting Industry–Academia Interface (2026) and is ranked among the Top 10 Best Colleges in India for Excellence in Academic Achievement by the Education World Grand Jury Higher Education Ranking 2026.</p>
         </div>
         <div>
           <p class="cf-role">In association with</p>
+          <img class="cf-host-ph" src="assets/ariel-campus.jpg" alt="Ariel University campus, Israel" loading="lazy">
           <img src="assets/ariel_en.png" alt="Ariel University" style="height:52px">
           <h3>Ariel University, Israel</h3>
           <p>Ariel University, Israel's newest public research university, has eight faculties and schools and serves over 15,000 students. Home to 25 research centres and 150 state-of-the-art laboratories, it leads advances in health sciences, cybersecurity, robotics and archaeology, and serves as an academic and clinical hub for its region.</p>
