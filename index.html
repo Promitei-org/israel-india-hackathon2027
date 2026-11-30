@@ -481,6 +481,9 @@ footer b{color:var(--on-navy)}
 .pg-conf .hk-ticks2 a,.pg-conf .hk-addr a,.pg-conf .cf-note a{color:#1E4F7E}
 .pg-conf .hk-addr{border-left-color:#2F6DB0}
 .cf-lead{font-size:clamp(19px,1.8vw,22px)!important;line-height:1.45!important;color:#0C1A2D!important}
+.cf-inaug{display:flex;align-items:center;gap:22px;margin-top:30px}
+.cf-inaug img{width:110px;height:110px;border-radius:50%;object-fit:cover;flex:none}
+.cf-inaug>div{padding-left:16px;border-left:3px solid #2F6DB0}
 .cf-plen{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:30px}
 .cf-plen article{display:flex;flex-direction:column;gap:16px}
 .cf-plen img{width:100%;aspect-ratio:4/3.4;object-fit:cover;object-position:center 22%;display:block}
@@ -1247,7 +1250,7 @@ footer b{color:var(--on-navy)}
       <div class="hk2-chips">
         <span class="key"><b>8 Dec 2026</b>Abstract submission</span>
         <span><b>22 Dec 2026</b>Notification of acceptance</span>
-        <span><b>10 Jan 2027</b>Final paper submission</span>
+        <span><b>10 Jan 2027</b>Registration &amp; final paper</span>
         <span><b>3 Feb 2027</b>Conference day</span>
       </div>
       <div class="cta-row">
@@ -1282,7 +1285,15 @@ footer b{color:var(--on-navy)}
 
   <section id="cf-plenary" class="hk-sec tint">
     <div class="wrap">
-      <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> On site · 3 February 2027</p><h2 class="hk-h">Plenary sessions</h2>
+      <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> On site · 3 February 2027</p><h2 class="hk-h">Invited speakers</h2>
+      <div class="cf-inaug">
+        <img src="assets/pinhasov.jpg" alt="Prof. Albert Pinhasov" loading="lazy">
+        <div>
+          <p class="cf-sess">Inaugural address</p>
+          <p class="cf-name">Prof. Albert Pinhasov</p>
+          <p class="cf-role">Rector, Ariel University, Israel</p>
+        </div>
+      </div>
       <div class="cf-plen">
         <article>
           <img src="assets/michaelevski.jpg" alt="Prof. Izhak Michaelevski" loading="lazy">
@@ -1380,7 +1391,7 @@ footer b{color:var(--on-navy)}
           <tr><td>Industry professionals</td><td>INR 1,000 <span>(≈ USD 11.5)</span></td></tr>
           <tr><td>Foreign delegates</td><td><b>USD 50</b></td></tr>
         </table>
-        <p class="cf-note">Foreign delegates receive the payment link by email. Registration link: <span class="hk-soon">Info available soon</span></p>
+        <p class="cf-note">Foreign delegates receive the payment link by email. Registration (after acceptance): <a href="https://forms.gle/jmMRjyFaKdZGhhy9A" target="_blank" rel="noopener">registration form</a></p>
       </div>
     </div>
   </section>
@@ -1437,9 +1448,9 @@ footer b{color:var(--on-navy)}
       <div>
         <div class="hk-addr">
           <p class="hk-phase hk-dk">CONFERENCE OFFICE</p>
-          <p><a href="mailto:conference@srcw.ac.in">conference@srcw.ac.in</a> · 0422-2243624 · <a href="https://srcw.ac.in/" target="_blank" rel="noopener">www.srcw.ac.in</a></p>
+          <p><a href="mailto:conference@srcw.ac.in">conference@srcw.ac.in</a> · 0422-2243624 · <a href="https://srcw.ac.in/" target="_blank" rel="noopener">www.srcw.ac.in</a> · <a href="https://conference.srcw.ac.in/home" target="_blank" rel="noopener">conference.srcw.ac.in</a></p>
         </div>
-        <ul class="cf-people" style="margin-top:22px"><li><b>Dr. D. Gayathri Devi</b><span>Associate Professor, School of Computer Science, SRCW · +91 97865 89246</span></li><li><b>Dr. N. Gunasheela</b><span>Associate Professor, School of Life Science, SRCW · +91 95786 81630</span></li></ul>
+        <ul class="cf-people" style="margin-top:22px"><li><b>Dr. D. Gayathri Devi</b><span>Associate Professor, School of Computer Science, SRCW · +91 97865 89246</span></li><li><b>Dr. N. Gunasheela</b><span>Assistant Professor, School of Life Science, SRCW · +91 95786 81630</span></li></ul>
       </div>
     </div>
   </section>
