@@ -51,6 +51,7 @@ Hosting: GitHub Pages from `main`, repository root. Every push to `main` goes li
 - SRCW advisory board photos (`srcw-chitra.jpg`, `srcw-tajunisha.jpg`, `srcw-thamaraiselvi.jpg`, `srcw-gokilamani.jpg`, 360 × 360) come from the official srcw.ac.in staff pages (leadership, staff profiles, Microbiology department dean block).
 - Conference organisers (Mark, 29 Nov 2026): organised by SRCW in association with Ariel University (never "jointly organised"). Hosts section labels: "Organised by" over SRCW, "In association with" over Ariel.
 - From the SRCW brochure (SRCW-Conference-2027.pdf, 30 Nov 2026): inaugural address by Prof. Albert Pinhasov, Rector (shown above the plenary cards, section heading "Invited speakers"); registration, full paper submission and payment form (after acceptance) https://forms.gle/jmMRjyFaKdZGhhy9A (fees note); SRCW conference site https://conference.srcw.ac.in/home (contact section); Dr. N. Gunasheela is Assistant Professor.
+- Conference fees: INR amounts only (no USD estimates, Mark 30 Nov 2026); foreign delegates USD 50. Under the table `.cf-pay`: blue "Registration form" button (forms.gle/jmMRjyFaKdZGhhy9A) and SRCW's UPI "Scan and pay" QR from the brochure, regenerated as `assets/srcw-upi-qr.svg` (same UPI string: ICICI eazypay, payee SRCW, tr=EZYS7548817333) plus a `upi://` link for phones.
 - Conference content comes from the SRCW brochure (dates, plenary sessions with Prof. Izhak Michaelevski, Prof. Amit Dvir, Dr. Nadia Iermakov, fees, advisory board).
 
 ## Open items

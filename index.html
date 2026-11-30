@@ -509,6 +509,14 @@ footer b{color:var(--on-navy)}
 .cf-fees th{text-align:left;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#4A5868;padding:8px 0;border-bottom:2px solid #0C1A2D}
 .cf-fees td{padding:11px 0;border-bottom:1px solid #C9D3DB;color:#26323F}
 .cf-fees td span{color:#5B6877;font-size:14px}
+.cf-pay{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:start;max-width:860px;margin-top:26px;padding-top:24px;border-top:2px solid #0C1A2D}
+.cf-pay-k{font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#2F6DB0}
+.cf-pay-t{margin-top:6px;font-size:19px;font-weight:800;font-stretch:110%;line-height:1.3;color:#0C1A2D}
+.cf-reg-btn{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:15px 28px;border-radius:999px;background:#2F6DB0;color:#fff!important;font-weight:800;font-stretch:115%;font-size:17px;letter-spacing:.02em;text-decoration:none;box-shadow:0 8px 22px rgba(47,109,176,.35)}
+.cf-reg-btn:hover{background:#1E4F7E}
+.cf-pay-qr{display:flex;gap:18px;align-items:center;max-width:380px}
+.cf-pay-qr img{width:150px;height:150px;flex:none;border:1px solid #C9D3DB}
+@media (max-width:760px){.cf-pay{grid-template-columns:1fr}}
 .cf-note{margin-top:12px;font-size:14.5px;color:#4A5868}
 .cf-board{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:28px}
 .cf-board>div{padding-left:20px;border-left:3px solid #2F6DB0}
@@ -1385,13 +1393,27 @@ footer b{color:var(--on-navy)}
         <p class="cf-sub" style="margin-top:36px">Registration fees</p>
         <table class="cf-fees">
           <tr><th>Category</th><th>Fee</th></tr>
-          <tr><td>Students</td><td>INR 300 <span>(≈ USD 3.5)</span></td></tr>
-          <tr><td>Research scholars</td><td>INR 600 <span>(≈ USD 7)</span></td></tr>
-          <tr><td>Academicians</td><td>INR 600 <span>(≈ USD 7)</span></td></tr>
-          <tr><td>Industry professionals</td><td>INR 1,000 <span>(≈ USD 11.5)</span></td></tr>
+          <tr><td>Students</td><td>INR 300</td></tr>
+          <tr><td>Research scholars</td><td>INR 600</td></tr>
+          <tr><td>Academicians</td><td>INR 600</td></tr>
+          <tr><td>Industry professionals</td><td>INR 1,000</td></tr>
           <tr><td>Foreign delegates</td><td><b>USD 50</b></td></tr>
         </table>
-        <p class="cf-note">Foreign delegates receive the payment link by email. Registration, full paper submission and payment (after acceptance): <a href="https://forms.gle/jmMRjyFaKdZGhhy9A" target="_blank" rel="noopener">registration form</a></p>
+        <div class="cf-pay">
+          <div class="cf-pay-reg">
+            <p class="cf-pay-k">After acceptance</p>
+            <p class="cf-pay-t">Register, submit your full paper and pay the fee</p>
+            <a class="cf-reg-btn" href="https://forms.gle/jmMRjyFaKdZGhhy9A" target="_blank" rel="noopener">Registration form <span aria-hidden="true">→</span></a>
+            <p class="cf-note">Each author registers individually. Foreign delegates receive the payment link by email.</p>
+          </div>
+          <div class="cf-pay-qr">
+            <img src="assets/srcw-upi-qr.svg" alt="UPI payment QR code of Sri Ramakrishna College of Arts and Science for Women" width="150" height="150">
+            <div>
+              <p class="cf-pay-k">Scan and pay</p>
+              <p class="cf-note">UPI payment to Sri Ramakrishna College of Arts and Science for Women (from the SRCW brochure). On a phone: <a href="upi://pay?pa=MSSRIRAMAKRISHNACOLLEGEOFARTSANDSCIENCEFORWOMEN.eazypay@icici&amp;pn=M/S.SRI%20RAMAKRISHNA%20COLLEGE%20OF%20ARTS%20AND%20SCIENCE%20FOR%20WOMEN&amp;tr=EZYS7548817333&amp;cu=INR&amp;mc=">pay with a UPI app</a></p>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
