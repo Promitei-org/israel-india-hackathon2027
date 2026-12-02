@@ -61,9 +61,18 @@ Hosting: GitHub Pages from `main`, repository root. Every push to `main` goes li
 - Conference Hosts section: campus photos from the SRCW brochure page 4 above each logo (`srcw-building.jpg`, `ariel-campus.jpg`). Guidelines section: heading full width, then two columns (`.cf-guide-g`): guidelines list | fees table + registration button + UPI QR.
 - Conference content comes from the SRCW brochure (dates, plenary sessions with Prof. Izhak Michaelevski, Prof. Amit Dvir, Dr. Nadia Iermakov, fees, advisory board).
 
+- Site update (Mark, 2 Dec 2026):
+  - Every event page has a white `.day-org` strip right under the hero: "ORGANISED BY" logos of that day and "WITH THE SUPPORT OF" the Israel Economic and Trade Mission and the Consulate General of Israel (hackathon: SRCW, Ariel, Promitei Ltd, Promitei Data, TechGuard, SNR; Industry Day: SREC, SNR, TechGuard, Promitei Ltd, Ariel). Conference keeps its own `.cf-org` strip (SRCW × Ariel). Short descriptions of each organiser sit at the bottom of the page (hackathon `#hk-orgs`, Industry Day `#ind-who`), in the `.orgs` list style.
+  - Hackathon: tracks text follows the flyer; the internal "problem statements are kept general…" note is replaced by "Challenges to be revealed after registration closes." "Full rules and evaluation criteria" line removed.
+  - Industry Day: the separate Programme section is merged into "About the day · Programme" (`#ind-prog` is the two-column list inside `#ind-about`). Chamber section shows the Trade Mission logo ("WITH THE SUPPORT OF"); the "Founding members…" and "Interested in the Chamber? Write to…" lines were removed. How to attend steps use `.st-n` numbers on their own line in equal columns.
+  - Venue with address and an embedded Google map (`iframe.map-em`, `hl=en`) on all three pages (hackathon `#hk-final`, Industry Day `#ind-venue`, conference `#cf-venue`).
+  - Contacts: hackathon questions hackathon@promitei.com; everything else mark@promitei.com (contact section on each page and the site footer `.foot-contact`).
+  - Start-screen logo marquee is driven by JS (`.mq-wrap.on`): it auto-scrolls, and users can swipe, drag, use the wheel or the ‹ › buttons; CSS animation stays as the no-JS fallback.
+  - Top bar on screens ≤980 px shows the full lockup on two lines ("ISRAEL–INDIA ●●●●" / "INNOVATION WEEK", `.b-w`) instead of dropping "ISRAEL–INDIA".
+
 ## Open items
 - Industry Day: Sri Ramakrishna Engineering College is not listed among the "Organised by" logos on the hackathon page — only on Industry Day and the marquee, per Mark's instruction; revisit if he wants it on the hackathon page too.
 - Industry Day: speakers and participants (Biopharmax India confirmed).
-- Chamber of Commerce: founding members, membership, how to join, dedicated contact.
-- Hackathon: mentors and jury list, rules and FAQ answers marked "Info available soon".
+- Chamber of Commerce: founding members, membership, how to join (not shown on the site by Mark's decision, 2 Dec 2026).
+- Hackathon: mentors and jury list, FAQ answers marked "Info available soon".
 - Google Form confirmation message still says mark@promitei.com (change in the form settings).

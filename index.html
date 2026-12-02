@@ -107,6 +107,29 @@ footer b{color:var(--on-navy)}
   .marquee-track{animation:none!important;flex-wrap:wrap;width:auto;justify-content:center}
   .marquee-track a[aria-hidden="true"]{display:none}
 }
+.mq-wrap{position:relative}
+.mq-wrap.on .marquee{overflow-x:auto;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.mq-wrap.on .marquee::-webkit-scrollbar{display:none}
+.mq-wrap.on .marquee.drag{cursor:grabbing;user-select:none}
+.mq-wrap.on .marquee-track{animation:none}
+.mq-nav{display:none;position:absolute;top:50%;z-index:2;width:42px;height:42px;margin-top:-9px;align-items:center;justify-content:center;border:1px solid #C9D2DC;border-radius:50%;background:#fff;color:#0C1A2D;font-size:26px;line-height:1;cursor:pointer;padding:0 0 3px}
+.mq-nav.prev{left:6px}.mq-nav.next{right:6px}
+.mq-nav:hover,.mq-nav:focus-visible{border-color:#0C1A2D}
+.mq-wrap.on .mq-nav{display:flex}
+.day-org{background:#fff;border-bottom:1px solid #DCE2E8}
+.day-org-in{display:flex;flex-wrap:wrap;gap:20px 64px;padding-top:24px;padding-bottom:24px}
+.day-org .hk-phase{font-size:12.5px}
+.day-org .hk-logos{margin-top:12px;gap:16px 34px;align-items:center}
+.day-org .hk-lg img{max-width:190px}
+@media (max-width:700px){.day-org .hk-logos{gap:14px 24px}.day-org .hk-lg img{max-height:42px;max-width:150px;height:auto!important}}
+.map-em{display:block;width:100%;height:300px;border:0;margin-top:20px;background:#E9EEF3}
+.ind-prog.two{grid-template-columns:1fr 1fr;gap:24px 36px;margin-top:28px}
+@media (max-width:760px){.ind-prog.two{grid-template-columns:1fr}}
+.pg-hack .org{border-left-color:#0B9E78}
+.foot-contact{margin-top:10px}
+.ind-pillars .st-n{display:block;font-weight:300;font-size:30px;line-height:1.05;color:#C9761B;letter-spacing:0;margin-bottom:4px}
+#ind-attend .ind-pillars h3{font-size:17px;font-stretch:100%;letter-spacing:.02em}
+footer a{color:var(--on-navy)}
 
 .hub-foot p{color:var(--muted);font-size:14.5px}
 .hhero{background:var(--navy);color:#FFFFFF;overflow:hidden}
@@ -446,6 +469,9 @@ footer b{color:var(--on-navy)}
 @media (max-width:980px){.brand .b-x{display:none}}
 @media (max-width:340px){.top .wrap{padding:0 12px}.tabs a{padding:6px 5px;font-size:12.5px}.top .brand{font-size:11px;letter-spacing:0}.tabs{gap:0}}
 @media (max-width:560px){.top .wrap{gap:8px}.top .brand{font-size:12px;letter-spacing:.02em;gap:0 .35em}.b-dots{gap:3px}.b-dots i{width:6px;height:6px}.tabs a{padding:7px 7px;font-size:13px}}
+/* narrow screens: keep the full lockup, stacked on two lines */
+@media (max-width:980px){.top .brand .b-x{display:inline}.top .brand{display:grid;grid-template-columns:auto auto;justify-content:start;align-items:center;row-gap:3px;line-height:1.05;font-size:13px}.top .brand .b-w{grid-column:1/-1;font-size:.86em;letter-spacing:.06em}.top .b-dots{display:inline-flex}}
+@media (max-width:380px){.top .brand{font-size:11.5px}.top .b-dots i{width:5px;height:5px}}
 
 /* per-day accents for shared hk components */
 .pg-ind .hk-subnav button:hover{background:#FBEBD3;color:#9A5B0B}
@@ -459,7 +485,7 @@ footer b{color:var(--on-navy)}
 .ind-bridge svg{width:100%;height:auto;display:block}
 .ind-lead{font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:#0C1A2D}
 .ind-lead b{font-weight:800}
-.ind-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px}
+.ind-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
 .ind-pillars>div{padding-left:18px;border-left:3px solid #C9761B}
 .ind-pillars h3{font-size:20px;font-weight:800;font-stretch:125%;color:#0C1A2D;text-transform:uppercase;letter-spacing:.03em}
 .ind-pillars p{margin-top:6px;font-size:15.5px;line-height:1.55;color:#3C4957}
@@ -853,7 +879,7 @@ footer b{color:var(--on-navy)}
 </div>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#" aria-label="Israel–India Innovation Week, Coimbatore 2027: all events"><b class="b-x">ISRAEL–INDIA</b> <span class="b-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> INNOVATION WEEK<span class="b-c"> · <b>COIMBATORE</b> 2027</span></a>
+    <a class="brand" href="#" aria-label="Israel–India Innovation Week, Coimbatore 2027: all events"><b class="b-x">ISRAEL–INDIA</b> <span class="b-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> <span class="b-w">INNOVATION WEEK</span><span class="b-c"> · <b>COIMBATORE</b> 2027</span></a>
     <nav class="tabs" aria-label="Events">
       <a href="#hackathon" data-v="hackathon">1 Feb<span> · Hackathon</span></a>
       <a href="#industry-day" data-v="industry-day">2 Feb<span> · Industry Day</span></a>
@@ -910,7 +936,7 @@ footer b{color:var(--on-navy)}
   <div class="hub-foot">
     <div class="wrap">
       <p><b style="color:#0C1A2D">ISRAEL–INDIA INNOVATION WEEK · COIMBATORE 2027</b> · 1–3 February · Hackathon, Industry Day and International Scientific Conference</p>
-      <div class="marquee" aria-label="Organisers and partners"><div class="marquee-track"><a class="mq-card" href="https://srcw.ac.in/" target="_blank" rel="noopener"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" loading="lazy"></a><a class="mq-card" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" loading="lazy"></a><a class="mq-card" href="https://srec.ac.in/" target="_blank" rel="noopener"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" loading="lazy"></a><a class="mq-card" href="https://techguardlabs.com/" target="_blank" rel="noopener"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" loading="lazy"></a><a class="mq-card" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" loading="lazy"></a><a class="mq-card" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/promitei-data.png" alt="Promitei Data" loading="lazy"></a><a class="mq-card" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/ariel_en.png" alt="Ariel University" loading="lazy"></a><a class="mq-card" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" loading="lazy"></a><a class="mq-card" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" loading="lazy"></a><a class="mq-card" href="https://biopharmax.com/" target="_blank" rel="noopener"><img src="assets/biopharmax.png" alt="Biopharmax India" loading="lazy"></a><a class="mq-card" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" loading="lazy"></a><a class="mq-card" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/acic.png" alt="Ariel Cyber Innovation Center" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://srcw.ac.in/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://srec.ac.in/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://techguardlabs.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.promitei.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.promitei.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/promitei-data.png" alt="Promitei Data" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.ariel.ac.il/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/ariel_en.png" alt="Ariel University" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://biopharmax.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/biopharmax.png" alt="Biopharmax India" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.ariel.ac.il/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.ariel.ac.il/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/acic.png" alt="Ariel Cyber Innovation Center" loading="lazy"></a></div></div></div>
+      <div class="mq-wrap"><button type="button" class="mq-nav prev" aria-label="Scroll logos back">&#8249;</button><button type="button" class="mq-nav next" aria-label="Scroll logos forward">&#8250;</button><div class="marquee" aria-label="Organisers and partners"><div class="marquee-track"><a class="mq-card" href="https://srcw.ac.in/" target="_blank" rel="noopener"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" loading="lazy"></a><a class="mq-card" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" loading="lazy"></a><a class="mq-card" href="https://srec.ac.in/" target="_blank" rel="noopener"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" loading="lazy"></a><a class="mq-card" href="https://techguardlabs.com/" target="_blank" rel="noopener"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" loading="lazy"></a><a class="mq-card" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" loading="lazy"></a><a class="mq-card" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/promitei-data.png" alt="Promitei Data" loading="lazy"></a><a class="mq-card" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/ariel_en.png" alt="Ariel University" loading="lazy"></a><a class="mq-card" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" loading="lazy"></a><a class="mq-card" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" loading="lazy"></a><a class="mq-card" href="https://biopharmax.com/" target="_blank" rel="noopener"><img src="assets/biopharmax.png" alt="Biopharmax India" loading="lazy"></a><a class="mq-card" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" loading="lazy"></a><a class="mq-card" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/acic.png" alt="Ariel Cyber Innovation Center" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://srcw.ac.in/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://srec.ac.in/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://techguardlabs.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.promitei.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.promitei.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/promitei-data.png" alt="Promitei Data" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.ariel.ac.il/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/ariel_en.png" alt="Ariel University" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener" tabindex="-1"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://biopharmax.com/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/biopharmax.png" alt="Biopharmax India" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.ariel.ac.il/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" loading="lazy"></a><a class="mq-card" aria-hidden="true" href="https://www.ariel.ac.il/" target="_blank" rel="noopener" tabindex="-1"><img src="assets/acic.png" alt="Ariel Cyber Innovation Center" loading="lazy"></a></div></div></div></div>
     </div>
   </div>
 </div>
@@ -933,8 +959,14 @@ footer b{color:var(--on-navy)}
       </div>
     </div>
   </div>
+  <div class="day-org">
+    <div class="wrap day-org-in">
+      <div><p class="hk-phase hk-dk">ORGANISED BY</p><div class="hk-logos"><a class="hk-lg-a" href="https://srcw.ac.in/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:46px"></figure></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:38px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/promitei-data.png" alt="Promitei Data" style="height:34px"></figure></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></figure></a></div></div>
+      <div><p class="hk-phase hk-dk">WITH THE SUPPORT OF</p><div class="hk-logos"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:62px"></figure></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:62px"></figure></a></div></div>
+    </div>
+  </div>
   <nav class="hk-subnav" aria-label="On this page"><div class="wrap">
-    <button data-go="hk-about">About</button><button data-go="hk-tracks">Tracks</button><button data-go="hk-how">How it works</button><button data-go="hk-final">Final day</button><button data-go="hk-prizes">Prizes</button><button data-go="hk-who">Who can apply</button><button data-go="hk-mentors">Mentors and jury</button><button data-go="hk-orgs">Organisers</button><button data-go="hk-faq">FAQ</button>
+    <button data-go="hk-about">About</button><button data-go="hk-tracks">Tracks</button><button data-go="hk-how">How it works</button><button data-go="hk-final">Final day</button><button data-go="hk-prizes">Prizes</button><button data-go="hk-who">Who can apply</button><button data-go="hk-mentors">Mentors and jury</button><button data-go="hk-faq">FAQ</button><button data-go="hk-orgs">Organisers</button>
   </div></nav>
 
   <section id="hk-about" class="hk-sec">
@@ -955,17 +987,17 @@ footer b{color:var(--on-navy)}
         <article class="t1">
           <p class="hk-tn t1">TRACK 01</p>
           <h3>FROM HEALTH <em>RECORDS</em></h3>
-          <p class="hk-for t1">For young AI, IT and data professionals</p>
-          <p>Work with real clinical records and turn them into data that research can actually use. Build the tools that make health data clean, safe and ready for AI and clinical research.</p>
+          <p class="hk-for t1">For AI, IT and data students and young talents</p>
+          <p>Hospitals hold years of patient records, but most of it is too messy and too sensitive for research to use. Build the tools that make health data clean, safe and ready for AI and clinical research.</p>
         </article>
         <article class="t2">
           <p class="hk-tn t2">TRACK 02</p>
           <h3>TO RECORD <em>HEALTH</em></h3>
-          <p class="hk-for t2">For early-career biotech and life-science researchers</p>
-          <p>Use real-world health data to discover what keeps people healthy for longer. Explore longevity and anti-ageing science, and turn data into evidence for the next breakthroughs in health research.</p>
+          <p class="hk-for t2">For early-career biotech and life-science students and researchers</p>
+          <p>Why do some people stay healthy for longer? Use real-world data to explore longevity and healthy ageing, and turn it into evidence for the next breakthroughs in health research.</p>
         </article>
       </div>
-      <p class="hk-note">Problem statements are kept general so that participants from different backgrounds can relate to them. Detailed challenges are developed by the organisers together with industry partners.</p>
+      <p class="hk-note">Challenges to be revealed after registration closes.</p>
     </div>
   </section>
 
@@ -999,6 +1031,7 @@ footer b{color:var(--on-navy)}
           <p>Sri Ramakrishna College of Arts and Science for Women<br>395, Sarojini Naidu Road, New Siddhapudur<br>Coimbatore, Tamil Nadu 641044, India</p>
           <p><a href="https://www.google.com/maps/search/?api=1&query=Sri+Ramakrishna+College+of+Arts+and+Science+for+Women+Coimbatore" target="_blank" rel="noopener">Open in Google Maps</a> · <a href="https://srcw.ac.in/" target="_blank" rel="noopener">srcw.ac.in</a></p>
         </div>
+        <iframe class="map-em" title="Map: Sri Ramakrishna College of Arts and Science for Women, Coimbatore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Sri+Ramakrishna+College+of+Arts+and+Science+for+Women,+395+Sarojini+Naidu+Road,+New+Siddhapudur,+Coimbatore+641044&z=16&hl=en&output=embed"></iframe>
       </div>
     </div>
   </section>
@@ -1034,7 +1067,6 @@ footer b{color:var(--on-navy)}
           <li>Teams of 3–4, registered by the team lead</li>
           <li>Work online in January, defend in Coimbatore on 1 February</li>
         </ul>
-        <p class="hk-note" style="margin-top:14px">Full rules and evaluation criteria: <span class="hk-soon">Info available soon</span></p>
       </div>
     </div>
   </section>
@@ -1051,18 +1083,6 @@ footer b{color:var(--on-navy)}
     <div class="wrap hk-cta-in">
       <p><b>REGISTRATION OPENS DECEMBER 1ST</b><br><span>Register your team by 7 January 2027</span></p>
       <a class="hk-btn dark" href="https://docs.google.com/forms/d/e/1FAIpQLScEMz4rVoQZzacMbOktG83VV28Fr87YQ7xnI-uB3hmg0mNEqA/viewform" target="_blank" rel="noopener">Register your team</a>
-    </div>
-  </section>
-
-  <section id="hk-orgs" class="hk-sec">
-    <div class="wrap">
-      <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Organisers</p><h2 class="hk-h">Who is behind the hackathon</h2>
-      <p class="hk-phase hk-dk" style="margin-top:26px">ORGANISED BY</p>
-      <div class="hk-logos"><a class="hk-lg-a" href="https://srcw.ac.in/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:56px"></figure></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:56px"><span class="cap">incl.</span><img class="hk-lg-sub" src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" style="height:40px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/promitei-data.png" alt="Promitei Data" style="height:40px"></figure></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:52px"></figure></a><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:62px"></figure></a></div>
-      <p class="hk-phase hk-dk" style="margin-top:40px">WITH THE SUPPORT OF</p>
-      <div class="hk-logos"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:78px"></figure></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:78px"></figure></a></div>
-      <p class="hk-phase hk-dk" style="margin-top:26px">INDUSTRY PARTNERS</p>
-      <p class="hk-support"><span class="hk-soon">Info available soon</span></p>
     </div>
   </section>
 
@@ -1083,11 +1103,29 @@ footer b{color:var(--on-navy)}
     </div>
   </section>
 
-  <section class="hk-sec tint">
+  <section id="hk-orgs" class="hk-sec tint">
+    <div class="wrap">
+      <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Organisers and supporters</p><h2 class="hk-h">Who is behind the hackathon</h2>
+      <div class="orgs" style="margin-top:28px">
+        <div class="org"><a class="org-lg-a" href="https://srcw.ac.in/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:40px"></div></a><div><h3>Sri Ramakrishna College of Arts and Science for Women</h3><p>An autonomous college in Coimbatore with more than 35 years of academic heritage. Host of the final day on 1 February; evaluates the project proposals together with Ariel University.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:38px"></div></a><div><h3>Ariel University</h3><p>Israel’s newest public research university, with 25 research centres and 150 laboratories. Home of the Institute for Personalized and Translational Medicine.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:40px"></div></a><div><h3>Promitei Ltd</h3><p>Israeli company connecting industry and markets between Israel and India, co-founder of TechGuard Labs Foundation.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/promitei-data.png" alt="Promitei Data" style="height:34px"></div></a><div><h3>Promitei Data</h3><p>Offers internship opportunities to hackathon participants.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></div></a><div><h3>TechGuard Labs Foundation</h3><p>A joint Israel–India foundation for cyber, AI and data innovation, with offices in Coimbatore (SREC SPARK) and Tel Aviv. Offers internship opportunities to hackathon participants.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></div></a><div><h3>SNR Sons Charitable Trust</h3><p>The Coimbatore trust behind the Sri Ramakrishna institutions, including Sri Ramakrishna College of Arts and Science for Women, host of the final day.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:48px"></div></a><div><h3>Consulate General of Israel to South India</h3><p>Israel’s diplomatic mission to South India, based in Bengaluru, marking a decade of presence in the region.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:48px"></div></a><div><h3>Israel Economic and Trade Mission, Bengaluru</h3><p>Israel’s Economic and Trade Mission to India, connecting Israeli companies with Indian business across South India.</p></div></div>
+      </div>
+      <p class="ind-meta" style="margin-top:30px">Industry partners: <span class="hk-soon">Info available soon</span></p>
+    </div>
+  </section>
+
+  <section class="hk-sec">
     <div class="wrap hk-2col">
       <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Contact</p><h2 class="hk-h">Questions</h2></div>
       <ul class="hk-ticks2 plain">
         <li>Hackathon team · <a href="mailto:hackathon@promitei.com">hackathon@promitei.com</a></li>
+        <li>Industry Day and general enquiries · <a href="mailto:mark@promitei.com?subject=Israel%E2%80%93India%20Innovation%20Week">mark@promitei.com</a></li>
       </ul>
     </div>
   </section>
@@ -1107,30 +1145,24 @@ footer b{color:var(--on-navy)}
       </div>
     </div>
   </div>
+  <div class="day-org">
+    <div class="wrap day-org-in">
+      <div><p class="hk-phase hk-dk">ORGANISED BY</p><div class="hk-logos"><a class="hk-lg-a" href="https://srec.ac.in/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></figure></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:38px"></figure></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:44px"></figure></a></div></div>
+      <div><p class="hk-phase hk-dk">WITH THE SUPPORT OF</p><div class="hk-logos"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:62px"></figure></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:62px"></figure></a></div></div>
+    </div>
+  </div>
 
   <nav class="hk-subnav" aria-label="On this page"><div class="wrap">
-    <button data-go="ind-about">About</button><button data-go="ind-prog">Programme</button><button data-go="ind-chamber">Chamber of Commerce</button><button data-go="ind-cic">Innovation Centre</button><button data-go="ind-who">Organisers &amp; Guests</button><button data-go="ind-attend">How to attend</button><button data-go="ind-venue">Venue</button>
+    <button data-go="ind-about">About &amp; programme</button><button data-go="ind-chamber">Chamber of Commerce</button><button data-go="ind-cic">Innovation Centre</button><button data-go="ind-attend">How to attend</button><button data-go="ind-venue">Venue</button><button data-go="ind-who">Organisers &amp; Guests</button><button data-go="ind-contact">Contact</button>
   </div></nav>
 
   <section id="ind-about" class="hk-sec">
     <div class="wrap hk-2col">
-      <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> About the day</p><h2 class="hk-h">Witness history</h2></div>
+      <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> About the day · Programme</p><h2 class="hk-h">Witness history</h2></div>
       <div>
         <p class="ind-lead">On 2 February two Israel–India institutions are born in Coimbatore: the <b>Israel–Tamil Nadu Chamber of Commerce</b> and the <b>TechGuard Cyber Innovation Centre</b>.</p>
         <p class="hk-prose-p">Industry Day is the business heart of Israel–India Innovation Week. Between the hackathon on 1 February and the scientific conference on 3 February, it brings together industry, government, academia and start-ups from Israel and Tamil Nadu at SREC SPARK in Coimbatore.</p>
-        <p class="hk-prose-p">Two landmark moments define the day: the opening of the <b>Israel–Tamil Nadu Chamber of Commerce</b> and the foundation stone of the <b>TechGuard Cyber Innovation Centre</b>, the first AI, Data and Cyber Innovation Centre in Tamil Nadu. Together they turn Israel–India cooperation into lasting institutions: a platform for business, and a place for technology, talent and research.</p>
-        <p class="hk-prose-p">Workshops, networking sessions and plenary discussions with leaders from Israel and India complete the programme.</p>
-        <p class="hk-phase hk-dk" style="margin-top:34px">IN PARTNERSHIP WITH</p>
-        <div class="hk-logos ind-gov"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:78px"></figure></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:78px"></figure></a></div>
-      </div>
-    </div>
-  </section>
-
-  <section id="ind-prog" class="hk-sec tint">
-    <div class="wrap hk-2col">
-      <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Programme</p><h2 class="hk-h">What happens on 2 February</h2></div>
-      <div>
-        <ol class="ind-prog">
+        <ol class="ind-prog two" id="ind-prog">
           <li><b>Opening of the Israel–Tamil Nadu Chamber of Commerce</b><p>Launch of a new platform for business cooperation between Israel and Tamil Nadu.</p><button type="button" class="ind-link ind-more" data-go="ind-chamber">About the Chamber</button></li>
           <li><b>Foundation stone ceremony</b><p>Laying the foundation stone for the TechGuard Cyber Innovation Centre, the first AI, Data and Cyber Innovation Centre in Tamil Nadu.</p><button type="button" class="ind-link ind-more" data-go="ind-cic">About the Centre</button></li>
           <li><b>Workshops and networking sessions</b><p>Hands-on sessions and meetings between companies, researchers, start-ups and students.</p></li>
@@ -1162,8 +1194,8 @@ footer b{color:var(--on-navy)}
           <div><h3>Partner</h3><p>Open the way to joint projects in technology, innovation and trade.</p></div>
           <div><h3>Grow</h3><p>A year-round channel for cooperation, not a one-day event.</p></div>
         </div>
-        <p class="ind-meta">Founding members, membership and how to join: <span class="hk-soon">Info available soon</span></p>
-        <p class="ind-meta">Interested in the Chamber? Write to <a href="mailto:mark@promitei.com?subject=Israel%E2%80%93Tamil%20Nadu%20Chamber%20of%20Commerce">mark@promitei.com</a></p>
+        <p class="hk-phase hk-dk" style="margin-top:34px">WITH THE SUPPORT OF</p>
+        <div class="hk-logos"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:78px"></figure></a></div>
       </div>
     </div>
   </section>
@@ -1202,32 +1234,15 @@ footer b{color:var(--on-navy)}
     </div>
   </section>
 
-  <section id="ind-who" class="hk-sec">
-    <div class="wrap">
-      <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> People and organisations</p><h2 class="hk-h">Organisers &amp; Guests</h2>
-      <div class="orgs" style="margin-top:28px">
-        <div class="org"><a class="org-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></div></a><div><h3>SNR Sons Charitable Trust</h3><p>The Coimbatore trust behind the Sri Ramakrishna institutions, including Sri Ramakrishna Engineering College and its SREC SPARK incubation centre, host of Industry Day.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://srec.ac.in/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" style="height:44px"></div></a><div><h3>Sri Ramakrishna Engineering College</h3><p>One of the Sri Ramakrishna institutions of SNR Sons Charitable Trust in Coimbatore. Home to SREC SPARK, the start-up incubation and innovation centre hosting Industry Day.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:38px"></div></a><div><h3>Ariel University</h3><p>Israel’s newest public research university, with 25 research centres and 150 laboratories. Home of the Ariel Cyber Innovation Center.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></div></a><div><h3>TechGuard Labs Foundation</h3><p>A joint Israel–India foundation for cyber, AI and data innovation, with offices in Coimbatore (SREC SPARK) and Tel Aviv. Initiator of the TechGuard Cyber Innovation Centre.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:40px"></div></a><div><h3>Promitei Ltd</h3><p>Israeli company connecting industry and markets between Israel and India, co-founder of TechGuard Labs Foundation.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:48px"></div></a><div><h3>Consulate General of Israel to South India</h3><p>Israel’s diplomatic mission to South India, based in Bengaluru, marking a decade of presence in the region.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:48px"></div></a><div><h3>Israel Economic and Trade Mission, Bengaluru</h3><p>Israel’s Economic and Trade Mission to India, connecting Israeli companies with Indian business across South India.</p></div></div>
-        <div class="org"><a class="org-lg-a" href="https://biopharmax.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/biopharmax.png" alt="Biopharmax India" style="height:46px"></div></a><div><h3>Biopharmax India</h3><p>Design and turnkey construction of pharmaceutical and biotech manufacturing facilities. Designer of the TechGuard Cyber Innovation Centre.</p></div></div>
-      </div>
-      <p class="ind-meta" style="margin-top:30px">More speakers and participants: <span class="hk-soon">Info available soon</span></p>
-    </div>
-  </section>
-
   <section id="ind-attend" class="hk-sec tint">
     <div class="wrap hk-2col">
       <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Participation</p><h2 class="hk-h">How to attend</h2></div>
       <div>
         <p class="ind-lead">Industry Day is <b>by invitation only</b>. Invitations are subject to the availability of places and to confirmation by the organisers.</p>
         <div class="ind-pillars">
-          <div><h3>01 Request</h3><p>Fill in the invitation request form by <b>14 January 2027</b>.</p></div>
-          <div><h3>02 Review</h3><p>The organisers review all requests. A request may be declined without stating a reason.</p></div>
-          <div><h3>03 Confirmation</h3><p>Selected guests receive a confirmation by email. Bring the same ID document to the venue.</p></div>
+          <div><h3><span class="st-n">01</span>Request</h3><p>Fill in the invitation request form by <b>14 January 2027</b>.</p></div>
+          <div><h3><span class="st-n">02</span>Review</h3><p>The organisers review all requests. A request may be declined without stating a reason.</p></div>
+          <div><h3><span class="st-n">03</span>Confirmation</h3><p>Selected guests receive a confirmation by email. Bring the same ID document to the venue.</p></div>
         </div>
         <div class="ind-att-cta"><a class="hk-btn ind-main" href="https://docs.google.com/forms/d/e/1FAIpQLSfvIqpw32zAWfYhezo7_4ch6j8QBM7wnzYxZ2v9VE6vx2xxbQ/viewform" target="_blank" rel="noopener">Request an invitation</a><p>Requests by <b>14 January 2027</b></p></div>
         <div class="ind-wh">
@@ -1256,11 +1271,40 @@ footer b{color:var(--on-navy)}
             <p>SREC SPARK, Sri Ramakrishna Engineering College Campus<br>Vattamalaipalayam, N.G.G.O. Colony Post<br>Coimbatore, Tamil Nadu 641022, India</p>
             <p><a href="https://www.google.com/maps/search/?api=1&query=Sri+Ramakrishna+Engineering+College+Coimbatore" target="_blank" rel="noopener">Open in Google Maps</a> · <a href="https://srecspark.org/" target="_blank" rel="noopener">srecspark.org</a></p>
           </div>
+          <iframe class="map-em" title="Map: SREC SPARK, Sri Ramakrishna Engineering College, Coimbatore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=SREC+SPARK,+Sri+Ramakrishna+Engineering+College,+Vattamalaipalayam,+Coimbatore+641022&z=15&hl=en&output=embed"></iframe>
         </div>
       </div>
     </div>
   </section>
 
+
+  <section id="ind-who" class="hk-sec tint">
+    <div class="wrap">
+      <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> People and organisations</p><h2 class="hk-h">Organisers &amp; Guests</h2>
+      <div class="orgs" style="margin-top:28px">
+        <div class="org"><a class="org-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></div></a><div><h3>SNR Sons Charitable Trust</h3><p>The Coimbatore trust behind the Sri Ramakrishna institutions, including Sri Ramakrishna Engineering College and its SREC SPARK incubation centre, host of Industry Day.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://srec.ac.in/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" style="height:44px"></div></a><div><h3>Sri Ramakrishna Engineering College</h3><p>One of the Sri Ramakrishna institutions of SNR Sons Charitable Trust in Coimbatore. Home to SREC SPARK, the start-up incubation and innovation centre hosting Industry Day.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:38px"></div></a><div><h3>Ariel University</h3><p>Israel’s newest public research university, with 25 research centres and 150 laboratories. Home of the Ariel Cyber Innovation Center.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></div></a><div><h3>TechGuard Labs Foundation</h3><p>A joint Israel–India foundation for cyber, AI and data innovation, with offices in Coimbatore (SREC SPARK) and Tel Aviv. Initiator of the TechGuard Cyber Innovation Centre.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:40px"></div></a><div><h3>Promitei Ltd</h3><p>Israeli company connecting industry and markets between Israel and India, co-founder of TechGuard Labs Foundation.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:48px"></div></a><div><h3>Consulate General of Israel to South India</h3><p>Israel’s diplomatic mission to South India, based in Bengaluru, marking a decade of presence in the region.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:48px"></div></a><div><h3>Israel Economic and Trade Mission, Bengaluru</h3><p>Israel’s Economic and Trade Mission to India, connecting Israeli companies with Indian business across South India.</p></div></div>
+        <div class="org"><a class="org-lg-a" href="https://biopharmax.com/" target="_blank" rel="noopener"><div class="org-lg"><img src="assets/biopharmax.png" alt="Biopharmax India" style="height:46px"></div></a><div><h3>Biopharmax India</h3><p>Design and turnkey construction of pharmaceutical and biotech manufacturing facilities. Designer of the TechGuard Cyber Innovation Centre.</p></div></div>
+      </div>
+      <p class="ind-meta" style="margin-top:30px">More speakers and participants: <span class="hk-soon">Info available soon</span></p>
+    </div>
+  </section>
+
+  <section id="ind-contact" class="hk-sec">
+    <div class="wrap hk-2col">
+      <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Contact</p><h2 class="hk-h">Questions</h2></div>
+      <ul class="hk-ticks2 plain">
+        <li>Industry Day and Chamber of Commerce · <a href="mailto:mark@promitei.com?subject=Industry%20Day%202%20February%202027">mark@promitei.com</a></li>
+        <li>Hackathon · <a href="mailto:hackathon@promitei.com">hackathon@promitei.com</a></li>
+        <li>Scientific conference · <a href="mailto:conference@srcw.ac.in">conference@srcw.ac.in</a></li>
+      </ul>
+    </div>
+  </section>
 
   <section class="hk-cta">
     <div class="wrap hk-cta-in">
@@ -1299,7 +1343,7 @@ footer b{color:var(--on-navy)}
   </div>
 
   <nav class="hk-subnav" aria-label="On this page"><div class="wrap">
-    <button data-go="cf-about">About</button><button data-go="cf-plenary">Plenary sessions</button><button data-go="cf-themes">Call for abstracts</button><button data-go="cf-why">Why submit</button><button data-go="cf-guide">Guidelines and fees</button><button data-go="cf-board">Advisory board</button><button data-go="cf-hosts">Hosts</button><button data-go="cf-contact">Contact</button>
+    <button data-go="cf-about">About</button><button data-go="cf-plenary">Plenary sessions</button><button data-go="cf-themes">Call for abstracts</button><button data-go="cf-why">Why submit</button><button data-go="cf-guide">Guidelines and fees</button><button data-go="cf-board">Advisory board</button><button data-go="cf-hosts">Hosts</button><button data-go="cf-venue">Venue</button><button data-go="cf-contact">Contact</button>
   </div></nav>
 
   <section id="cf-about" class="hk-sec cf-about">
@@ -1469,7 +1513,7 @@ footer b{color:var(--on-navy)}
     </div>
   </section>
 
-  <section id="cf-hosts" class="hk-sec tint">
+  <section id="cf-hosts" class="hk-sec">
     <div class="wrap">
       <p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Hosts</p><h2 class="hk-h">Organisers</h2>
       <div class="cf-hosts">
@@ -1491,6 +1535,20 @@ footer b{color:var(--on-navy)}
     </div>
   </section>
 
+  <section id="cf-venue" class="hk-sec tint">
+    <div class="wrap hk-2col">
+      <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> 3 February 2027 · Venue</p><h2 class="hk-h">On site at SRCW, Coimbatore</h2></div>
+      <div class="hk-venue">
+        <div class="hk-addr" style="margin-top:0">
+          <p class="hk-phase hk-dk">ADDRESS</p>
+          <p>Sri Ramakrishna College of Arts and Science for Women<br>395, Sarojini Naidu Road, New Siddhapudur<br>Coimbatore, Tamil Nadu 641044, India</p>
+          <p><a href="https://www.google.com/maps/search/?api=1&query=Sri+Ramakrishna+College+of+Arts+and+Science+for+Women+Coimbatore" target="_blank" rel="noopener">Open in Google Maps</a> · Presentations online or on site (hybrid)</p>
+        </div>
+        <iframe class="map-em" title="Map: Sri Ramakrishna College of Arts and Science for Women, Coimbatore" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Sri+Ramakrishna+College+of+Arts+and+Science+for+Women,+395+Sarojini+Naidu+Road,+New+Siddhapudur,+Coimbatore+641044&z=16&hl=en&output=embed"></iframe>
+      </div>
+    </div>
+  </section>
+
   <section id="cf-contact" class="hk-sec">
     <div class="wrap hk-2col">
       <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> Contact</p><h2 class="hk-h">Questions about the conference</h2></div>
@@ -1500,6 +1558,7 @@ footer b{color:var(--on-navy)}
           <p><a href="mailto:conference@srcw.ac.in">conference@srcw.ac.in</a> · 0422-2243624 · <a href="https://srcw.ac.in/" target="_blank" rel="noopener">www.srcw.ac.in</a> · <a href="https://conference.srcw.ac.in/home" target="_blank" rel="noopener">conference.srcw.ac.in</a></p>
         </div>
         <ul class="cf-people" style="margin-top:22px"><li><b>Dr. D. Gayathri Devi</b><span>Associate Professor, School of Computer Science, SRCW · +91 97865 89246</span></li><li><b>Dr. N. Gunasheela</b><span>Assistant Professor, School of Life Science, SRCW · +91 95786 81630</span></li></ul>
+        <p class="hk-note" style="margin-top:18px">Innovation Week, general enquiries: <a href="mailto:mark@promitei.com?subject=Israel%E2%80%93India%20Innovation%20Week">mark@promitei.com</a></p>
       </div>
     </div>
   </section>
@@ -1523,6 +1582,7 @@ footer b{color:var(--on-navy)}
 <footer>
   <div class="wrap">
     <p><b>Israel–India Innovation Week · Coimbatore 2027</b> · Sri Ramakrishna College of Arts and Science for Women and Ariel University, with Promitei, TechGuard Labs Foundation and SNR Sons Charitable Trust</p>
+    <p class="foot-contact">Hackathon: <a href="mailto:hackathon@promitei.com">hackathon@promitei.com</a> · Industry Day and general enquiries: <a href="mailto:mark@promitei.com">mark@promitei.com</a> · Conference: <a href="mailto:conference@srcw.ac.in">conference@srcw.ac.in</a></p>
   </div>
 </footer>
 <script>
@@ -1621,6 +1681,30 @@ footer b{color:var(--on-navy)}
   /* prizes podium grows once when scrolled into view */
   (function(){var z=document.getElementById('hk-prizes');if(!z||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
     z.classList.add('pre');var o=new IntersectionObserver(function(e){if(e[0].isIntersecting){z.classList.remove('pre');o.disconnect();}},{threshold:.35});o.observe(z.querySelector('.pz-tracks'));})();
+  /* logo strip: auto-scroll that can also be scrolled, dragged or stepped with the arrows */
+  (function(){var w=document.querySelector('.mq-wrap');if(!w||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var m=w.querySelector('.marquee'),tr=m.querySelector('.marquee-track'),pos=0,paused=false,timer=null,last=0,drag=null,moved=false;
+    w.classList.add('on');
+    function period(){return (tr.scrollWidth+(parseFloat(getComputedStyle(tr).columnGap)||0))/2;}
+    function hold(ms){paused=true;clearTimeout(timer);if(ms)timer=setTimeout(function(){paused=false;},ms);}
+    function wrap(){var p=period();if(!p)return;if(m.scrollLeft>=p)m.scrollLeft-=p;else if(m.scrollLeft<=0)m.scrollLeft+=p;}
+    function tick(t){var dt=Math.min(60,t-(last||t));last=t;
+      if(paused||!m.offsetWidth){pos=m.scrollLeft;}else{var p=period();pos+=dt*0.045;if(p&&pos>=p)pos-=p;m.scrollLeft=pos;}
+      requestAnimationFrame(tick);}
+    m.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')hold(0);});
+    m.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse'&&!drag)hold(1200);});
+    m.addEventListener('touchstart',function(){hold(0);},{passive:true});
+    m.addEventListener('touchend',function(){wrap();hold(2500);},{passive:true});
+    m.addEventListener('wheel',function(){wrap();hold(2500);},{passive:true});
+    m.addEventListener('focusin',function(){hold(0);});
+    m.addEventListener('focusout',function(){hold(1200);});
+    m.addEventListener('pointerdown',function(e){if(e.pointerType!=='mouse'||e.button)return;wrap();drag={x:e.clientX,s:m.scrollLeft};moved=false;hold(0);});
+    window.addEventListener('pointermove',function(e){if(!drag)return;var dx=e.clientX-drag.x;if(Math.abs(dx)>5){moved=true;m.classList.add('drag');}m.scrollLeft=drag.s-dx;});
+    window.addEventListener('pointerup',function(){if(!drag)return;drag=null;m.classList.remove('drag');hold(1500);});
+    m.addEventListener('click',function(e){if(moved){e.preventDefault();moved=false;}},true);
+    m.addEventListener('dragstart',function(e){e.preventDefault();});
+    w.querySelectorAll('.mq-nav').forEach(function(b){b.addEventListener('click',function(){hold(3500);wrap();m.scrollBy({left:(b.classList.contains('prev')?-1:1)*Math.max(260,m.offsetWidth*0.6),behavior:'smooth'});});});
+    requestAnimationFrame(tick);})();
   document.querySelectorAll('[aria-disabled="true"]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();});});
 })();
 </script>
