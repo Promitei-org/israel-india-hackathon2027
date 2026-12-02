@@ -117,11 +117,15 @@ footer b{color:var(--on-navy)}
 .mq-nav:hover,.mq-nav:focus-visible{border-color:#0C1A2D}
 .mq-wrap.on .mq-nav{display:flex}
 .day-org{background:#fff;border-bottom:1px solid #DCE2E8}
-.day-org-in{display:flex;flex-wrap:wrap;gap:20px 64px;padding-top:24px;padding-bottom:24px}
-.day-org .hk-phase{font-size:12.5px}
-.day-org .hk-logos{margin-top:12px;gap:16px 34px;align-items:center}
-.day-org .hk-lg img{max-width:190px}
-@media (max-width:700px){.day-org .hk-logos{gap:14px 24px}.day-org .hk-lg img{max-height:42px;max-width:150px;height:auto!important}}
+.day-org .wrap.day-org-in{max-width:1300px;display:flex;align-items:flex-start;gap:0;padding-top:20px;padding-bottom:22px}
+.do-g{min-width:0;flex:0 1 auto}
+.do-s{flex:none;margin-left:28px;padding-left:28px;border-left:1px solid #C9D2DC}
+.day-org .hk-phase{font-size:12px;letter-spacing:.08em}
+.do-l{display:flex;align-items:center;gap:22px;margin-top:12px;min-width:0}
+.do-l .hk-lg-a{flex:0 1 auto;min-width:0;display:flex}
+.do-l img{display:block;width:auto;max-width:100%;object-fit:contain;mix-blend-mode:multiply}
+@media (max-width:1180px){.do-l{gap:16px}.do-l img{height:auto!important;max-height:36px}.do-s{margin-left:20px;padding-left:20px}}
+@media (max-width:860px){.day-org .wrap.day-org-in{flex-direction:column;gap:16px}.do-s{margin-left:0;padding-left:0;border-left:0;border-top:1px solid #DCE2E8;padding-top:14px;width:100%}.do-l{flex-wrap:wrap;gap:14px 22px}.do-l img{max-height:38px;max-width:150px}}
 .map-em{display:block;width:100%;height:300px;border:0;margin-top:20px;background:#E9EEF3}
 .ind-prog.two{grid-template-columns:1fr 1fr;gap:24px 36px;margin-top:28px}
 @media (max-width:760px){.ind-prog.two{grid-template-columns:1fr}}
@@ -961,8 +965,8 @@ footer a{color:var(--on-navy)}
   </div>
   <div class="day-org">
     <div class="wrap day-org-in">
-      <div><p class="hk-phase hk-dk">ORGANISED BY</p><div class="hk-logos"><a class="hk-lg-a" href="https://srcw.ac.in/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:46px"></figure></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:38px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/promitei-data.png" alt="Promitei Data" style="height:34px"></figure></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></figure></a></div></div>
-      <div><p class="hk-phase hk-dk">WITH THE SUPPORT OF</p><div class="hk-logos"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:62px"></figure></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:62px"></figure></a></div></div>
+      <div class="do-g"><p class="hk-phase hk-dk">ORGANISED BY</p><div class="do-l"><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/ariel_en.png" alt="Ariel University" style="height:40px"></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" style="height:34px"></a><a class="hk-lg-a" href="https://srcw.ac.in/" target="_blank" rel="noopener"><img src="assets/fl_srcw.png" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:40px"></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:36px"></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/promitei-data.png" alt="Promitei Data" style="height:30px"></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></a></div></div>
+      <div class="do-g do-s"><p class="hk-phase hk-dk">WITH THE SUPPORT OF</p><div class="do-l"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:50px"></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:50px"></a></div></div>
     </div>
   </div>
   <nav class="hk-subnav" aria-label="On this page"><div class="wrap">
@@ -1024,7 +1028,7 @@ footer a{color:var(--on-navy)}
     <div class="wrap hk-2col">
       <div><p class="hk-kick"><span class="hk-dots" aria-hidden="true"><i style="background:#3094FF"></i><i style="background:#FFFFFF"></i><i style="background:#FF9933"></i><i style="background:#138808"></i></span> 1 February 2027 · Venue</p><h2 class="hk-h">Final day at SRCW, Coimbatore</h2></div>
       <div class="hk-venue">
-        <img src="assets/srcw-campus.jpg" alt="Campus of Sri Ramakrishna College of Arts and Science for Women, Coimbatore" loading="lazy">
+        <img src="assets/srcw-front.jpg" alt="Sri Ramakrishna College of Arts and Science for Women, Coimbatore" loading="lazy">
         <p class="hk-prose-p">Shortlisted teams present their projects on site to an international jury at <b>Sri Ramakrishna College of Arts and Science for Women</b>, an autonomous college with more than 35 years of academic heritage, offering undergraduate, postgraduate and doctoral programmes. The day ends with the awards and closing ceremony.</p>
         <div class="hk-addr">
           <p class="hk-phase hk-dk">ADDRESS</p>
@@ -1147,8 +1151,8 @@ footer a{color:var(--on-navy)}
   </div>
   <div class="day-org">
     <div class="wrap day-org-in">
-      <div><p class="hk-phase hk-dk">ORGANISED BY</p><div class="hk-logos"><a class="hk-lg-a" href="https://srec.ac.in/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></figure></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></figure></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:38px"></figure></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:44px"></figure></a></div></div>
-      <div><p class="hk-phase hk-dk">WITH THE SUPPORT OF</p><div class="hk-logos"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:62px"></figure></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><figure class="hk-lg"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:62px"></figure></a></div></div>
+      <div class="do-g"><p class="hk-phase hk-dk">ORGANISED BY</p><div class="do-l"><a class="hk-lg-a" href="https://www.sriramakrishnahospital.com/snr-sons-trust/" target="_blank" rel="noopener"><img src="assets/fl_snr.png" alt="SNR Sons Charitable Trust" style="height:54px"></a><a class="hk-lg-a" href="https://www.ariel.ac.il/" target="_blank" rel="noopener"><img src="assets/ariel_en.png" alt="Ariel University" style="height:40px"></a><a class="hk-lg-a" href="https://srec.ac.in/" target="_blank" rel="noopener"><img src="assets/fl_srec.png" alt="Sri Ramakrishna Engineering College" style="height:38px"></a><a class="hk-lg-a" href="https://techguardlabs.com/" target="_blank" rel="noopener"><img src="assets/fl_techguard.png" alt="TechGuard Labs Foundation" style="height:44px"></a><a class="hk-lg-a" href="https://www.promitei.com/" target="_blank" rel="noopener"><img src="assets/fl_promitei_ltd.png" alt="Promitei Ltd" style="height:36px"></a></div></div>
+      <div class="do-g do-s"><p class="hk-phase hk-dk">WITH THE SUPPORT OF</p><div class="do-l"><a class="hk-lg-a" href="https://embassies.gov.il/bangalore/Abouttheconsulate/Pages/Economic--Trade.aspx" target="_blank" rel="noopener"><img src="assets/fl_trade_mission.png" alt="Israel Economic and Trade Mission to India, Bangalore" style="height:50px"></a><a class="hk-lg-a" href="https://new.embassies.gov.il/bengaluru/en" target="_blank" rel="noopener"><img src="assets/fl_il_consulate.png" alt="Consulate General of Israel to South India" style="height:50px"></a></div></div>
     </div>
   </div>
 
@@ -1337,7 +1341,7 @@ footer a{color:var(--on-navy)}
 
   <div class="cf-org">
     <div class="wrap cf-org-in">
-      <div class="cf-org-lg"><img src="assets/srcw.svg" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:56px"><span aria-hidden="true">×</span><img src="assets/ariel_en.png" alt="Ariel University" style="height:48px"></div>
+      <div class="cf-org-lg"><img src="assets/ariel_en.png" alt="Ariel University" style="height:46px"><img src="assets/iptm.png" alt="Institute for Personalized and Translational Medicine, Ariel University" style="height:40px"><span aria-hidden="true">×</span><img src="assets/srcw.svg" alt="Sri Ramakrishna College of Arts and Science for Women" style="height:56px"></div>
       <p>Organised by the <b>School of Computer Science</b> and the <b>School of Life Science</b>, Sri Ramakrishna College of Arts and Science for Women, Coimbatore, in association with <b>Ariel University, Israel</b>.</p>
     </div>
   </div>
