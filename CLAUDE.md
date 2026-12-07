@@ -69,6 +69,7 @@ Hosting: GitHub Pages from `main`, repository root, custom domain set by the `CN
   - Venue with address and an embedded Google map (`iframe.map-em`, `hl=en`) on all three pages (hackathon `#hk-final`, Industry Day `#ind-venue`, conference `#cf-venue`).
   - Contacts: hackathon questions hackathon@promitei.com; everything else mark@promitei.com (contact section on each page and the site footer `.foot-contact`).
   - Start-screen logo marquee is driven by JS (`.mq-wrap.on`): it auto-scrolls, and users can swipe, drag, use the wheel or the ‹ › buttons; CSS animation stays as the no-JS fallback.
+  - Promitei Ltd. LinkedIn (Mark, 7 Dec 2026): https://www.linkedin.com/company/promitei-ltd/ (company page id 121394358), shown as `.li-link` with an inline "in" icon in the site footer (`.foot-social`), the hackathon and Industry Day "Questions" lists and the conference contact note.
   - Top bar on screens ≤980 px shows the full lockup on two lines ("ISRAEL–INDIA ●●●●" / "INNOVATION WEEK", `.b-w`) instead of dropping "ISRAEL–INDIA".
 
 ## Open items
