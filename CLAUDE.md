@@ -1,7 +1,7 @@
 # Israel–India Innovation Week · Coimbatore 2027 — event site
 
-Live site: https://promitei-org.github.io/israel-india-hackathon2027/
-Hosting: GitHub Pages from `main`, repository root. Every push to `main` goes live in about a minute.
+Live site: https://israel-india.promitei.com/
+Hosting: GitHub Pages from `main`, repository root, custom domain set by the `CNAME` file (Mark, 7 Dec 2026). DNS: Cloudflare zone promitei.com, CNAME `israel-india` → `promitei-org.github.io` (DNS only, grey cloud). The old address https://promitei-org.github.io/israel-india-hackathon2027/ redirects to the subdomain automatically (GitHub Pages behaviour); do not delete `CNAME`. Every push to `main` goes live in about a minute.
 
 ## Structure
 - `index.html` — the whole site in one file: CSS in `<style>`, small router script at the end, inline SVG artwork.
